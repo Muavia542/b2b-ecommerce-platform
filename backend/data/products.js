@@ -1,0 +1,218 @@
+module.exports = [
+  {
+    name: "XT-900 Turbine",
+    slug: "xt-900",
+    sku: "XT900-001",
+    category: "surgical",
+    categorySlug: "dental-surgery",
+    title: "High-Speed Handpiece",
+    price: 1299,
+    inventoryCount: 120,
+    images: [
+      {
+        url: "https://images.unsplash.com/photo-1588776814546-1c02f7f82876?auto=format&fit=crop&w=900&q=80",
+        altText: "XT-900 Turbine",
+      },
+    ],
+    attributes: {
+      rpm: "420,000 RPM",
+      bearings: "Ceramic Bearings",
+      sterilization: "Autoclave Ready",
+    },
+    description:
+      "A premium turbine designed for demanding clinical procedures, offering exceptional durability and consistency.",
+    tag: "Flagship",
+    rating: 4.9,
+    reviews: 342,
+    active: true,
+  },
+  {
+    name: "UltraScan 3D",
+    slug: "ultrascan-3d",
+    sku: "US3D-002",
+    category: "diagnostic",
+    categorySlug: "dental-implant",
+    title: "Intraoral Scanner",
+    price: 8499,
+    inventoryCount: 48,
+    images: [
+      {
+        url: "https://images.unsplash.com/photo-1615025241121-8e4f7aea15ce?auto=format&fit=crop&w=900&q=80",
+        altText: "UltraScan 3D Intraoral Scanner",
+      },
+    ],
+    attributes: {
+      accuracy: "25 micron accuracy",
+      capture: "Full color capture",
+      assistance: "AI-assisted",
+    },
+    description:
+      "An advanced scanner built to accelerate implant planning with crisp digital impressions and surgical clarity.",
+    tag: "New",
+    rating: 4.8,
+    reviews: 189,
+    active: true,
+  },
+  {
+    name: "ImplantPro Kit",
+    slug: "implantpro-kit",
+    sku: "IMPKIT-003",
+    category: "surgical",
+    categorySlug: "dental-implant",
+    title: "Complete Implant Set",
+    price: 12199,
+    inventoryCount: 35,
+    images: [
+      {
+        url: "https://images.unsplash.com/photo-1580281657520-fe1be01b48a8?auto=format&fit=crop&w=900&q=80",
+        altText: "ImplantPro Kit",
+      },
+    ],
+    attributes: {
+      guided: "Guided placement",
+      tray: "Sterile tray",
+      drills: "Precision drills",
+    },
+    description:
+      "A complete implant instrumentation kit that supports accurate placement and efficient operative flow.",
+    tag: "Pro",
+    rating: 4.7,
+    reviews: 214,
+    active: true,
+  },
+  {
+    name: "AlignFlex Wires",
+    slug: "alignflex-wires",
+    sku: "AFW-004",
+    category: "orthodontic",
+    categorySlug: "orthodontic",
+    title: "Premium Archwire",
+    price: 429,
+    inventoryCount: 210,
+    images: [
+      {
+        url: "https://images.unsplash.com/photo-1588776814546-1c02f7f82876?auto=format&fit=crop&w=900&q=80",
+        altText: "AlignFlex Wires",
+      },
+    ],
+    attributes: {
+      glide: "Low-friction glide",
+      memory: "Alloy memory",
+      finish: "Clear finish",
+    },
+    description:
+      "High-performance archwires designed for accelerated orthodontic treatment with superior control.",
+    tag: "Elite",
+    rating: 4.8,
+    reviews: 128,
+    active: true,
+  },
+  {
+    name: "SonicScale Pro",
+    slug: "sonicscale-pro",
+    sku: "SSP-005",
+    category: "diagnostic",
+    categorySlug: "dental-surgery",
+    title: "Ultrasonic Scaler",
+    price: 2199,
+    inventoryCount: 64,
+    images: [
+      {
+        url: "https://images.unsplash.com/photo-1580281657520-fe1be01b48a8?auto=format&fit=crop&w=900&q=80",
+        altText: "SonicScale Pro",
+      },
+    ],
+    attributes: {
+      vibration: "Micro vibration",
+      operation: "Quiet operation",
+      spray: "Auto-spray",
+    },
+    description:
+      "A precision ultrasonic scaler engineered for consistent calculus removal and patient comfort.",
+    tag: "Advanced",
+    rating: 4.6,
+    reviews: 98,
+    active: true,
+  },
+  {
+    name: "CBCTmini Vision",
+    slug: "cbctmini-vision",
+    sku: "CBCT-006",
+    category: "diagnostic",
+    categorySlug: "dental-implant",
+    title: "Compact Imaging",
+    price: 19950,
+    inventoryCount: 12,
+    images: [
+      {
+        url: "https://images.unsplash.com/photo-1588776814546-1c02f7f82876?auto=format&fit=crop&w=900&q=80",
+        altText: "CBCTmini Vision",
+      },
+    ],
+    attributes: {
+      scan: "3D volume scanning",
+      dose: "Low-dose capture",
+      speed: "Fast reconstruction",
+    },
+    description:
+      "A compact CBCT system for accurate diagnostics and implant-ready 3D imaging in a small footprint.",
+    tag: "Smart",
+    rating: 4.9,
+    reviews: 73,
+    active: true,
+  },
+  {
+    name: "DiamondCut Set",
+    slug: "diamondcut-set",
+    sku: "DCSET-007",
+    category: "restorative",
+    categorySlug: "dental-surgery",
+    title: "Handpiece Set",
+    price: 899,
+    inventoryCount: 87,
+    images: [
+      {
+        url: "https://images.unsplash.com/photo-1580281657520-fe1be01b48a8?auto=format&fit=crop&w=900&q=80",
+        altText: "DiamondCut Set",
+      },
+    ],
+    attributes: {
+      burs: "Precision burs",
+      durability: "Long-life diamonds",
+      grade: "Surgical grade",
+    },
+    description:
+      "A restorative handpiece set engineered for precise cutting, polishing, and long-term reliability.",
+    tag: "Pro",
+    rating: 4.7,
+    reviews: 157,
+    active: true,
+  },
+  {
+    name: "ClearBracket Elite",
+    slug: "clearbracket-elite",
+    sku: "CBE-008",
+    category: "orthodontic",
+    categorySlug: "orthodontic",
+    title: "Aesthetic Brackets",
+    price: 1099,
+    inventoryCount: 142,
+    images: [
+      {
+        url: "https://images.unsplash.com/photo-1580281657520-fe1be01b48a8?auto=format&fit=crop&w=900&q=80",
+        altText: "ClearBracket Elite",
+      },
+    ],
+    attributes: {
+      profile: "Low profile",
+      bond: "High bond strength",
+      finish: "Smooth finish",
+    },
+    description:
+      "Aesthetic orthodontic brackets built for patient comfort and dependable alignment performance.",
+    tag: "Clear",
+    rating: 4.8,
+    reviews: 204,
+    active: true,
+  },
+];
